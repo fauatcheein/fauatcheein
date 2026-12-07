@@ -628,3 +628,9 @@ nav a[aria-current="page"] { border-bottom-color: var(--field); }
 .slide-link a, .slide-orgs li { border-radius: 0; font-stretch: 100%; }
 .slide-portrait { border-width: 2px; }
 .prose .video-title { margin: 0 0 .5rem; }
+
+/* photo grid in news posts */
+.news-photos { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin: 1.5rem 0; }
+.news-photos figure { margin: 0; }
+.news-photos img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border: 1px solid var(--rule); }
+.news-photos figcaption { font-size: .85rem; color: var(--muted, #555); margin-top: .3rem; }
