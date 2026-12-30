@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T13:30:09Z",
+  "updated": "2026-12-30T12:49:16Z",
   "since": "2026-10-01",
   "total": 334,
   "countries": {
@@ -17,6 +17,7 @@
     "NG": 2,
     "SA": 2,
     "BD": 1,
+    "BE": 1,
     "BR": 1,
     "GR": 1,
     "MX": 1,
@@ -39,6 +40,7 @@
     "NG": "Nigeria",
     "SA": "Saudi Arabia",
     "BD": "Bangladesh",
+    "BE": "Belgium",
     "BR": "Brazil",
     "GR": "Greece",
     "MX": "Mexico",
