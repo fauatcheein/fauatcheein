@@ -21,9 +21,9 @@ permalink: /publications/
 </nav>
 
 {% assign journals = site.data.publications | where_exp: "p", "p.type != 'conference'" %}
-{% assign confs = site.data.publications | where: "type", "conference" %}
+{% assign confs = site.data.publications | where: "type", "conference" | sort: "year" | reverse %}
 
-<h2 id="journal" class="section-title">Selected journal articles</h2>
+<h2 id="journal" class="section-title">Journal articles</h2>
 {% assign years = journals | group_by: "year" | sort: "name" | reverse %}
 {% for y in years %}
 <h3 class="year">{{ y.name }}</h3>
@@ -32,11 +32,11 @@ permalink: /publications/
 </ol>
 {% endfor %}
 
-<h2 id="conference" class="section-title">Selected conference papers</h2>
+<h2 id="conference" class="section-title">Conference papers</h2>
 <ol class="pubs">
   {% for p in confs %}{% include pub.html p=p %}{% endfor %}
 </ol>
-<p class="more untagged">Plus 31 further international conference papers and 11 national congress papers (Argentina and Chile, 2005–2010).</p>
+<p class="more untagged">Plus 4 further international conference papers and 11 national congress papers (Argentina and Chile, 2005–2010).</p>
 
 <div class="untagged">
 <h2 id="books" class="section-title">Books and edited volumes</h2>
@@ -104,8 +104,8 @@ permalink: /publications/
       var key = active ? Array.from(active.classList).filter(function (c) { return c.indexOf('area-') === 0; }).join(' ') : '';
       status.className = 'filter-status ' + key;
       status.innerHTML = count
-        ? count + (count === 1 ? ' selected publication' : ' selected publications') + ' on <strong>' + labels[topic] + '</strong>. For the complete record, see <a href="{{ site.links.scholar }}">Google Scholar</a>.'
-        : 'No papers on <strong>' + labels[topic] + '</strong> are in this selected list yet. See the full record on <a href="{{ site.links.scholar }}">Google Scholar</a>.';
+        ? count + (count === 1 ? ' publication' : ' publications') + ' on <strong>' + labels[topic] + '</strong>. For the complete record, see <a href="{{ site.links.scholar }}">Google Scholar</a>.'
+        : 'No papers on <strong>' + labels[topic] + '</strong> are in this list yet. See the full record on <a href="{{ site.links.scholar }}">Google Scholar</a>.';
     } else { status.hidden = true; }
   }
 

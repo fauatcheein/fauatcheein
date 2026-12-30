@@ -1,8 +1,46 @@
-# Selected publications — one block per paper. Newest year appears first.
+# Publications — one block per paper. Newest year appears first.
 # Fields: title, authors, venue, year (required); doi, url, pdf, code, note (optional).
 # type: journal (default) or conference.
 # topics: list of slugs from _data/topics.yml, e.g. [plant-sensing, datasets]. Papers with a topic appear
 #   when someone clicks that research interest on the home page. Copy a block, paste it, and change the text.
+
+# ---------------------------------------------------------------- 2027
+- title: "Editorial - Introducing the 'Application Note' in Biosystems Engineering"
+  authors: "Demeyer, P., Katsoulas, N., Taylor, J., Aarnink, A., Auat Cheein, F., Bartzanas, T., Ferentinos, K., Gowing, J., Jian, F., Linker, R., Teitel, M., Vougioukas, S.G., Wulfsohn, D., Day, B., Koziel, J., Parkin, S."
+  venue: "Biosystems Engineering, 273, 104614"
+  year: 2027
+  doi: "10.1016/j.biosystemseng.2026.104614"
+  note: "Editorial"
+  topics: [field-robots]
+
+- title: "Reward Sparsity as an Implicit Regularizer for Effective Skid-Steer Robot Navigation in Cluttered Environments"
+  authors: "Águila, O., Torres-Torriti, M., Toro, R., Auat Cheein, F."
+  venue: "Lecture Notes in Networks and Systems, 2072 LNNS, 114–126"
+  year: 2027
+  doi: "10.1007/978-3-032-32216-6_10"
+  type: conference
+  topics: [navigation]
+
+- title: "A tomato maturity detection method against occlusion and variable illumination"
+  authors: "Fu, B., Li, W., Wang, D., Zhao, H., Li, X., Cui, D., Auat Cheein, F."
+  venue: "Computers and Electronics in Agriculture, 256, 112423"
+  year: 2027
+  doi: "10.1016/j.compag.2026.112423"
+  topics: [vision, food, manipulation]
+
+- title: "YOLO-PLS: edge-deployable real-time multi-class detection of ultra-small leaf spot lesions at canopy scale"
+  authors: "Feng, S., Liu, J., Zhang, Y., Li, S., Liu, L., Yue, J., Liu, Y., Feng, Z., He, L., Auat Cheein, F., Liu, Y., Guo, W."
+  venue: "Computers and Electronics in Agriculture, 258, 112594"
+  year: 2027
+  doi: "10.1016/j.compag.2026.112594"
+  topics: [vision, pests]
+
+- title: "Next-generation hyperspectral sensing for seafood quality and safety: From biochemical mechanisms to intelligent industrial applications"
+  authors: "Guo, Z., Feng, L., Li, W., Xing, K., Cao, L., Auat Cheein, F., Guo, X."
+  venue: "Trends in Food Science and Technology, 179, 106218"
+  year: 2027
+  doi: "10.1016/j.tifs.2026.106218"
+  topics: [spectral, food]
 
 # ---------------------------------------------------------------- 2026
 - title: "Infrared hyperspectral imaging integrated with an attentive spatial-spectral neural network for precise postharvest detection of Aspergillus flavus contamination and nutrient variations in peanut kernels"
@@ -130,9 +168,80 @@
   venue: "Algorithms, 19 (5)"
   year: 2026
   url: "https://hau.repository.guildhe.ac.uk/id/eprint/18375/"
+  topics: [field-robots, navigation]
+
+- title: "A Patch-Aligned Multimodal Deep Learning Framework for Non-Destructive Freshness Monitoring of Postharvest Mushrooms Using Hyperspectral Imaging"
+  authors: "Guo, Z., Wang, Y., Cao, L., Auat Cheein, F., Guo, X."
+  venue: "Foods, 15 (18), 3224"
+  year: 2026
+  doi: "10.3390/foods15183224"
+  topics: [spectral, vision, food]
+
+- title: "An integrated free-space microwave transmission-based measuring system for non-destructive prediction sensing of moisture content and bulk density in wheat"
+  authors: "Sacilik, K., Cetin, N., Kavuncuoğlu, E., Auat Cheein, F."
+  venue: "Computers and Electronics in Agriculture, 252, 112147"
+  year: 2026
+  doi: "10.1016/j.compag.2026.112147"
+  topics: [estimation, food]
+
+- title: "A cross-modal knowledge distillation framework transferring hyperspectral insights to smartphone edge computing for Agaricus bisporus freshness monitoring"
+  authors: "Guo, Z., Wang, Y., Cao, L., Feng, L., Li, W., Xing, K., Auat Cheein, F., Guo, X."
+  venue: "Smart Agricultural Technology, 15, 102516"
+  year: 2026
+  doi: "10.1016/j.atech.2026.102516"
+  topics: [spectral, vision, food]
+
+- title: "From Research to Deployment in Autonomous Agricultural Machinery: A Review of Path-Planning Technologies Against a Deployability Assessment Framework"
+  authors: "Wane, S., Shamshiri, R.R., Guo, W., Chen, H., Auat Cheein, F."
+  venue: "Computation, 14 (8), 194"
+  year: 2026
+  doi: "10.3390/computation14080194"
+  topics: [field-robots, navigation]
+
+- title: "Real-World Deployment of a Dynamic Selective LASER Weeding System Using Multispectral Imagery"
+  authors: "Wane, S., Wang, M., Butler, M., Auat Cheein, F."
+  venue: "IET Cyber-systems and Robotics, 8 (1), e70059"
+  year: 2026
+  doi: "10.1049/csy2.70059"
+  topics: [field-robots, spectral, pests]
+
+- title: "Performance Evaluation of Super-Resolution Techniques for Characterization and Phenotyping of Commodity Crops Using Multispectral Imagery"
+  authors: "Karukayil, A., Mota, J.F.C., Vásquez-Guevara, M., Arevalo-Ramirez, T., Auat Cheein, F."
+  venue: "Advanced Intelligent Systems"
+  year: 2026
+  doi: "10.1002/aisy.70610"
+  note: "In press"
+  topics: [spectral, vision, phenotyping]
+
+- title: "LEAN: Local Energy-Aware Navigation for Skid-Steer Robots via Deep Reinforcement Learning"
+  authors: "Aguila-Rigordi, O., Torres-Torriti, M., Toro, R., Auat Cheein, F., Araya, M."
+  venue: "IEEE Robotics and Automation Letters, 11 (12), 14236–14243"
+  year: 2026
+  doi: "10.1109/LRA.2026.3746160"
+  topics: [navigation]
+
+- title: "Deep Learning-Enhanced Dielectric Sensing for Rapid Quality Assessment of ‘Starks Gold’ Sweet Cherries"
+  authors: "Kavuncuoglu, E., Sacilik, K., Buzpinar, M.A., Ozbey, B., Cetin, N., Auat Cheein, F."
+  venue: "Agronomy, 16 (12), 1161"
+  year: 2026
+  doi: "10.3390/agronomy16121161"
+  topics: [vision, food]
+
+- title: "Underwater Image Enhancement via Structure–Texture Disentanglement"
+  authors: "Ge, H., Li, W., Zhang, Q., Zhang, T., Wang, D., Fu, B., Auat Cheein, F."
+  venue: "Signal Processing: Image Communication, 149, 117679"
+  year: 2026
+  doi: "10.1016/j.image.2026.117679"
+  topics: [vision]
+
+- title: "Beyond high accuracy: a cross-technology framework for validating AI driven mycotoxin screening in complex food matrices"
+  authors: "Guo, Z., Feng, L., Li, W., Xing, K., Guo, X., Cao, L., Auat Cheein, F."
+  venue: "Trends in Food Science and Technology, 178, 106137"
+  year: 2026
+  doi: "10.1016/j.tifs.2026.106137"
+  topics: [food, responsible-ai]
 
 # ---------------------------------------------------------------- 2025
-  topics: [field-robots, navigation]
 
 - title: "Opportunities and challenges for monitoring terrestrial biodiversity in the robotics age"
   authors: "Auat Cheein, F. et al."
@@ -239,9 +348,51 @@
   year: 2025
   doi: "10.1016/j.ifacol.2025.11.772"
   type: conference
+  topics: [spectral, responsible-ai, phenotyping]
+
+- title: "Non-invasive prediction of sweet cherry soluble solids content using dielectric spectroscopy and down-sampling techniques"
+  authors: "Sacilik, K., Cetin, N., Ozbey, B., Auat Cheein, F."
+  venue: "Smart Agricultural Technology, 10, 100782"
+  year: 2025
+  doi: "10.1016/j.atech.2025.100782"
+  topics: [estimation, food]
+
+- title: "Boosting grape bunch detection in RGB-D images using zero-shot annotation with Segment Anything and GroundingDINO"
+  authors: "Devanna, R.P., Reina, G., Auat Cheein, F., Milella, A."
+  venue: "Computers and Electronics in Agriculture, 229, 109611"
+  year: 2025
+  doi: "10.1016/j.compag.2024.109611"
+  topics: [vision, phenotyping]
+
+- title: "Estimation of the orientation of potatoes and detection bud eye position using potato orientation detection you only look once with fast and accurate features for the movement strategy of intelligent cutting robots"
+  authors: "Huang, J., Wang, X., Jin, C., Auat Cheein, F., Yang, X."
+  venue: "Engineering Applications of Artificial Intelligence, 142, 109923"
+  year: 2025
+  doi: "10.1016/j.engappai.2024.109923"
+  topics: [vision, manipulation, food]
+
+- title: "Finite element optimization of a flexible fin-ray-based soft robotic gripper for scalable fruit harvesting and manipulation"
+  authors: "Varghese, F., Auat Cheein, F., Koskinopoulou, M."
+  venue: "Smart Agricultural Technology, 11, 100899"
+  year: 2025
+  doi: "10.1016/j.atech.2025.100899"
+  topics: [manipulation, field-robots]
+
+- title: "Detection of Aspergillus flavus contamination in peanut kernels using a hybrid convolutional transformer-feature fusion network: A macro-micro integrated hyperspectral imaging approach and two-dimensional correlation spectroscopy analysis"
+  authors: "Guo, Z., Wang, H., Auat Cheein, F., Ren, Z., Xia, L., Darwish, I.A., Guo, Y., Sun, X."
+  venue: "Postharvest Biology and Technology, 225, 113489"
+  year: 2025
+  doi: "10.1016/j.postharvbio.2025.113489"
+  topics: [spectral, vision, food]
+
+- title: "A hybrid reinforcement learning strategy informed by RRT∗ for path planning of mobile robots in open-pit mining"
+  authors: "Zapata, S., Urvina, R., Aro, K., Aguilar, E., Auat Cheein, F., Prado, A."
+  venue: "RIAI - Revista Iberoamericana de Automatica e Informatica Industrial, 22 (1), 57–68"
+  year: 2025
+  doi: "10.4995/riai.2024.21581"
+  topics: [navigation, infrastructure]
 
 # ---------------------------------------------------------------- 2024
-  topics: [spectral, responsible-ai, phenotyping]
 
 - title: "Model Predictive Path-Following Framework for Generalized N-Trailer Vehicles in the Presence of Dynamic Obstacles Modeled as Soft Constraints"
   authors: "Deniz, N.N., Auat Cheein, F."
@@ -304,9 +455,86 @@
   year: 2024
   doi: "10.1109/ICECET61485.2024.10698035"
   type: conference
-
-# ---------------------------------------------------------------- 2023 and earlier (selected)
   topics: [legged, navigation]
+
+- title: "A systematic analysis of scan matching techniques for localization in dense orchards"
+  authors: "Guevara, J., Gené-Mola, J., Gregorio, E., Auat Cheein, F."
+  venue: "Smart Agricultural Technology, 9, 100607"
+  year: 2024
+  doi: "10.1016/j.atech.2024.100607"
+  topics: [lidar, field-robots]
+
+- title: "Yield prediction of root crops in field using remote sensing: A comprehensive review"
+  authors: "Jiang, H., Jiang, L., He, L., Murengami, B.G., Jing, X., Misiewicz, P.A., Auat Cheein, F., Fu, L."
+  venue: "Computers and Electronics in Agriculture, 227, 109600"
+  year: 2024
+  doi: "10.1016/j.compag.2024.109600"
+  topics: [uav-satellite, phenotyping]
+
+- title: "A modular sensing system with CANBUS communication for assisted navigation of an agricultural mobile robot"
+  authors: "Shamshiri, R.R., Navas, E., Dworak, V., Auat Cheein, F., Weltzien, C."
+  venue: "Computers and Electronics in Agriculture, 223, 109112"
+  year: 2024
+  doi: "10.1016/j.compag.2024.109112"
+  topics: [field-robots, navigation, estimation]
+
+- title: "Automated segmentation of individual leafy potato stems after canopy consolidation using YOLOv8x with spatial and spectral features for UAV-based dense crop identification"
+  authors: "Jiang, H., Gilbert Murengami, B., Jiang, L., Chen, C., Johnson, C., Auat Cheein, F., Fountas, S., Li, R., Fu, L."
+  venue: "Computers and Electronics in Agriculture, 219, 108795"
+  year: 2024
+  doi: "10.1016/j.compag.2024.108795"
+  topics: [vision, uav-satellite, phenotyping]
+
+- title: "Deep Learning based flower detection and counting in highly populated images: A peach grove case study"
+  authors: "Estrada, J.S., Vasconez, J.P., Fu, L., Auat Cheein, F."
+  venue: "Journal of Agriculture and Food Research, 15, 100930"
+  year: 2024
+  doi: "10.1016/j.jafr.2023.100930"
+  topics: [vision, phenotyping]
+
+- title: "A two-stage deep learning strategy for weed identification in grassfields"
+  authors: "Calderara-Cea, F., Torres-Torriti, M., Auat Cheein, F., Delpiano, J."
+  venue: "Computers and Electronics in Agriculture, 225, 109300"
+  year: 2024
+  doi: "10.1016/j.compag.2024.109300"
+  topics: [vision, pests]
+
+- title: "Assessing wildfire risk to critical infrastructure in central Chile: application to an electrical substation"
+  authors: "Severino, G., Fuentes, A., Valdivia, A., Auat Cheein, F., Reszka, P."
+  venue: "International Journal of Wildland Fire, 33 (4), WF22113"
+  year: 2024
+  doi: "10.1071/WF22113"
+  topics: [environment, infrastructure]
+
+- title: "Internet of robotic things with a local LoRa network for teleoperation of an agricultural mobile robot using a digital shadow"
+  authors: "Shamshiri, R.R., Navas, E., Dworak, V., Schütte, T., Weltzien, C., Auat Cheein, F."
+  venue: "Discover Applied Sciences, 6 (8), 414"
+  year: 2024
+  doi: "10.1007/s42452-024-06106-7"
+  topics: [field-robots, digital-twins]
+
+- title: "Model predictive path-following controller for Generalised N-Trailer vehicles with noisy sensors and disturbances"
+  authors: "Deniz, N., Jorquera, F., Torres-Torriti, M., Auat Cheein, F."
+  venue: "Control Engineering Practice, 142, 105747"
+  year: 2024
+  doi: "10.1016/j.conengprac.2023.105747"
+  topics: [navigation]
+
+- title: "Assessment of Triboelectric Nanogenerators for Electric Field Energy Harvesting"
+  authors: "Menéndez, O., Villacrés, J., Prado, A., Vásconez, J.P., Auat Cheein, F."
+  venue: "Sensors, 24 (8), 2507"
+  year: 2024
+  doi: "10.3390/s24082507"
+  topics: [infrastructure]
+
+- title: "Deep learning-based classification of visual symptoms of bacterial wilt disease caused by Ralstonia solanacearum in tomato plants"
+  authors: "Vásconez, J.P., Vásconez, I.N., Moya, V., Calderón-Díaz, M.J., Valenzuela, M., Besoain, X., Seeger, M., Auat Cheein, F."
+  venue: "Computers and Electronics in Agriculture, 227, 109617"
+  year: 2024
+  doi: "10.1016/j.compag.2024.109617"
+  topics: [vision, pests]
+
+# ---------------------------------------------------------------- 2023 and earlier
 
 - title: "Legged Robots in the Agricultural Context: Analysing Their Traverse Capabilities and Performance"
   authors: "Quail, C., Emonot-De Carolis, E., Auat Cheein, F."
@@ -391,9 +619,887 @@
   year: 2013
   doi: "10.1109/MIE.2013.2252957"
   note: "Cited in academic and industrial patents"
+  topics: [field-robots]
+
+- title: "Thin wire segmentation and reconstruction based on a novel image overlap-partitioning and stitching algorithm in apple fruiting wall architecture for robotic picking"
+  authors: "Jiang, H., Sun, X., Fang, W., Fu, L., Li, R., Auat Cheein, F., Majeed, Y."
+  venue: "Computers and Electronics in Agriculture, 209, 107840"
+  year: 2023
+  doi: "10.1016/j.compag.2023.107840"
+  topics: [vision, manipulation]
+
+- title: "Robust control strategy for generalized N-trailer vehicles based on a dual-stage disturbance observer"
+  authors: "Guevara, L., Jorquera, F., Walas, K., Auat Cheein, F."
+  venue: "Control Engineering Practice, 131, 105382"
+  year: 2023
+  doi: "10.1016/j.conengprac.2022.105382"
+  topics: [navigation]
+
+- title: "GNSS-Based Estimation of Average Instantaneous Power Consumption in Electric Vehicles"
+  authors: "Bustos, J.A.T., Orchard, M.E., Torres-Torriti, M., Auat Cheein, F."
+  venue: "IEEE Transactions on Industrial Electronics, 70 (9), 9281–9290"
+  year: 2023
+  doi: "10.1109/TIE.2022.3206748"
+  topics: [estimation, infrastructure]
+
+- title: "Machinery for potato harvesting: a state-of-the-art review"
+  authors: "Johnson, C.M., Auat Cheein, F."
+  venue: "Frontiers in Plant Science, 14, 1156734"
+  year: 2023
+  doi: "10.3389/fpls.2023.1156734"
+  topics: [field-robots]
+
+- title: "Apple orchard production estimation using deep learning strategies: A comparison of tracking-by-detection algorithms"
+  authors: "Villacrés, J., Viscaino, M., Delpiano, J., Vougioukas, S., Auat Cheein, F."
+  venue: "Computers and Electronics in Agriculture, 204, 107513"
+  year: 2023
+  doi: "10.1016/j.compag.2022.107513"
+  topics: [vision, phenotyping]
+
+- title: "Ignition of Wildland Fuels Exposed to a Time-Decreasing Incident Heat Flux"
+  authors: "Valenzuela, F., Rivera, J.I., Ebensperger, F., Alvarez, C., Reszka, P., Auat Cheein, F., Fuentes, A."
+  venue: "Combustion Science and Technology, 195 (14), 3596–3611"
+  year: 2023
+  doi: "10.1080/00102202.2023.2241201"
+  topics: [environment]
+
+- title: "Absolute joint-angle estimation of Generalised N-Trailer vehicles equipped with incremental encoders using moving horizon estimation"
+  authors: "Deniz, N., Jorquera, F., Auat Cheein, F."
+  venue: "ISA Transactions, 143, 678–691"
+  year: 2023
+  doi: "10.1016/j.isatra.2023.09.004"
+  topics: [estimation, navigation]
+
+- title: "Machine learning assisted remote forestry health assessment: a comprehensive state of the art review"
+  authors: "Estrada, J.S., Fuentes, A., Reszka, P., Auat Cheein, F."
+  venue: "Frontiers in Plant Science, 14, 1139232"
+  year: 2023
+  doi: "10.3389/fpls.2023.1139232"
+  topics: [environment, uav-satellite, vision]
+
+- title: "Remote Instantaneous Power Consumption Estimation of Electric Vehicles from Satellite Information"
+  authors: "Jorquera, F., Estrada, J., Auat Cheein, F."
+  venue: "Robotics, 12 (6), 151"
+  year: 2023
+  doi: "10.3390/robotics12060151"
+  topics: [estimation, uav-satellite, infrastructure]
+
+- title: "Workload and production assessment in the avocado harvesting process using human-robot collaborative strategies"
+  authors: "Vásconez, J.P., Auat Cheein, F."
+  venue: "Biosystems Engineering, 223, 56–77"
+  year: 2022
+  doi: "10.1016/j.biosystemseng.2022.08.010"
+  topics: [hri, manipulation, field-robots]
+
+- title: "Construction of 3D maps of vegetation indices retrieved from UAV multispectral imagery in forested areas"
+  authors: "Villacrés, J., Auat Cheein, F."
+  venue: "Biosystems Engineering, 213, 76–88"
+  year: 2022
+  doi: "10.1016/j.biosystemseng.2021.11.025"
+  topics: [uav-satellite, spectral, environment]
+
+- title: "Predicting the Elevation of Canopy Occluded Ground Points in Dense Forest Regions"
+  authors: "Arevalo-Ramirez, T., Auat Cheein, F."
+  venue: "IEEE Transactions on Geoscience and Remote Sensing, 60, 5619110"
+  year: 2022
+  doi: "10.1109/TGRS.2022.3152925"
+  topics: [environment, lidar]
+
+- title: "Displacement Current-Based Energy Harvesters in Power Grids: Topologies and Performance Evaluation"
+  authors: "Menendez, O., Auat Cheein, F., Rodriguez, J."
+  venue: "IEEE Industrial Electronics Magazine, 16 (3), 52–66"
+  year: 2022
+  doi: "10.1109/MIE.2021.3092306"
+  topics: [infrastructure]
+
+- title: "In-field piecewise regression based prognosis of the IPC in electrically powered agricultural machinery"
+  authors: "Villacrés, J., Auat Cheein, F."
+  venue: "Computers and Electronics in Agriculture, 202, 107324"
+  year: 2022
+  doi: "10.1016/j.compag.2022.107324"
+  topics: [estimation, field-robots]
+
+- title: "Assessment of Multispectral Vegetation Features for Digital Terrain Modeling in Forested Regions"
+  authors: "Arevalo-Ramirez, T., Guevara, J., Rivera, R.G., Villacres, J., Menendez, O., Fuentes, A., Auat Cheein, F."
+  venue: "IEEE Transactions on Geoscience and Remote Sensing, 60"
+  year: 2022
+  doi: "10.1109/TGRS.2021.3109601"
+  topics: [spectral, environment, uav-satellite]
+
+- title: "Recent Developments and Challenges of 3D-Printed Construction: A Review of Research Fronts"
+  authors: "Guamán-Rivera, R., Martínez-Rocamora, A., García-Alvarado, R., Muñoz-Sanguinetti, C., González-Böhme, L.F., Auat Cheein, F."
+  venue: "Buildings, 12 (2), 229"
+  year: 2022
+  doi: "10.3390/buildings12020229"
+  topics: [construction]
+
+- title: "Passive Landmark Geometry Optimization and Evaluation for Reliable Autonomous Navigation in Mining Tunnels Using 2D Lidars"
+  authors: "Torres-Torriti, M., Nazate-Burgos, P., Paredes-Lizama, F., Guevara, J., Auat Cheein, F."
+  venue: "Sensors, 22 (8), 3038"
+  year: 2022
+  doi: "10.3390/s22083038"
+  topics: [lidar, navigation, infrastructure]
+
+- title: "3D Spectral Graph Wavelet Point Signatures in Pre-Processing Stage for Mobile Laser Scanning Point Cloud Registration in Unstructured Orchard Environments"
+  authors: "Guevara, J., Gene-Mola, J., Gregorio, E., Auat Cheein, F."
+  venue: "IEEE Sensors Journal, 22 (2), 1720–1728"
+  year: 2022
+  doi: "10.1109/JSEN.2021.3129340"
+  topics: [lidar, field-robots]
+
+- title: "Retrieval of vegetation indices related to leaf water content from a single index: A case study of eucalyptus globulus (labill.) and pinus radiata (d. don.)"
+  authors: "Villacrés, J., Fuentes, A., Reszka, P., Auat Cheein, F."
+  venue: "Plants, 10 (4), 697"
+  year: 2021
+  doi: "10.3390/plants10040697"
+  topics: [spectral, environment]
+
+- title: "Evaluating the Limits of a LiDAR for an Autonomous Driving Localization"
+  authors: "De Paula Veronese, L., Auat Cheein, F., Mutz, F., Oliveira-Santos, T., Guivant, J.E., De Aguiar, E., Badue, C., De Souza, A.F."
+  venue: "IEEE Transactions on Intelligent Transportation Systems, 22 (3), 1449–1458"
+  year: 2021
+  doi: "10.1109/TITS.2020.2971054"
+  topics: [lidar, navigation]
+
+- title: "Analyzing the Capabilities of Electric Field Energy Harvesting Using Natural Leaves"
+  authors: "Menendez, O., Villacres, J., Rivera, R.G., Auat Cheein, F."
+  venue: "IEEE Access, 9, 158852–158861"
+  year: 2021
+  doi: "10.1109/ACCESS.2021.3129717"
+  topics: [infrastructure]
+
+- title: "Markov Chain Monte Carlo Parameter Estimation for Nonzero Slip Models of Wheeled Mobile Robots: A Skid-Steer Case Study"
+  authors: "Yandun, F., Torres-Torriti, M., Auat Cheein, F."
+  venue: "Journal of Mechanisms and Robotics, 13 (5), 050902"
+  year: 2021
+  doi: "10.1115/1.4051016"
+  topics: [estimation, navigation]
+
+- title: "A methodology for semantic action recognition based on pose and human-object interaction in avocado harvesting processes"
+  authors: "Vasconez, J.P., Admoni, H., Auat Cheein, F."
+  venue: "Computers and Electronics in Agriculture, 184, 106057"
+  year: 2021
+  doi: "10.1016/j.compag.2021.106057"
+  topics: [hri, vision, manipulation]
+
+- title: "Conditional Random Field Features and Structure Assessment for Digital Terrain Modeling"
+  authors: "Arevalo-Ramirez, T., Auat Cheein, F."
+  venue: "IEEE Access, 9, 37146–37155"
+  year: 2021
+  doi: "10.1109/ACCESS.2021.3061371"
+  topics: [environment, lidar]
+
+- title: "Comparison of 3D scan matching techniques for autonomous robot navigation in urban and agricultural environments"
+  authors: "Guevara, J., Gené-Mola, J., Gregorio, E., Torres-Torriti, M., Reina, G., Auat Cheein, F."
+  venue: "Journal of Applied Remote Sensing, 15 (2), 024508"
+  year: 2021
+  doi: "10.1117/1.JRS.15.024508"
+  topics: [lidar, navigation]
+
+- title: "Artificial intelligence for the early detection of colorectal cancer: A comprehensive review of its advantages and misconceptions"
+  authors: "Viscaino, M., Bustos, J.T., Muñoz, P., Auat Cheein, C., Auat Cheein, F."
+  venue: "World Journal of Gastroenterology, 27 (38), 6399–6414"
+  year: 2021
+  doi: "10.3748/wjg.v27.i38.6399"
+  topics: [vision, diagnosis]
+
+- title: "Workspace analysis of a mobile manipulator with obstacle avoidance in 3D printing tasks"
+  authors: "Rivera, R.G., Alvarado, R.G., Martínez-Rocamora, A., Auat Cheein, F."
+  venue: "Applied Sciences, 11 (17), 7923"
+  year: 2021
+  doi: "10.3390/app11177923"
+  topics: [construction, manipulation]
+
+- title: "Distributed tube-based nonlinear MPC for motion control of skid-steer robots with terra-mechanical constraints"
+  authors: "Prado, A.J., Torres-Torriti, M., Auat Cheein, F."
+  venue: "IEEE Robotics and Automation Letters, 6 (4), 8045–8052"
+  year: 2021
+  doi: "10.1109/LRA.2021.3102328"
+  topics: [navigation]
+
+- title: "Improving the manual harvesting operation efficiency by coordinating a fleet of N-trailer vehicles"
+  authors: "Guevara, L., Rocha, R.P., Auat Cheein, F."
+  venue: "Computers and Electronics in Agriculture, 185, 106103"
+  year: 2021
+  doi: "10.1016/j.compag.2021.106103"
+  topics: [navigation, field-robots, manipulation]
+
+- title: "Single bands leaf reflectance prediction based on fuel moisture content for forestry applications"
+  authors: "Arevalo-Ramirez, T.A., Castillo, A.H.F., Cabello, P.S.R., Auat Cheein, F."
+  venue: "Biosystems Engineering, 202, 79–95"
+  year: 2021
+  doi: "10.1016/j.biosystemseng.2020.12.003"
+  topics: [spectral, environment]
+
+- title: "Collision risk reduction of N-trailer agricultural machinery by off-track minimization"
+  authors: "Guevara, L., Michałek, M.M., Auat Cheein, F."
+  venue: "Computers and Electronics in Agriculture, 178, 105757"
+  year: 2020
+  doi: "10.1016/j.compag.2020.105757"
+  topics: [navigation, field-robots, safety]
+
+- title: "The role of 5G technologies: Challenges in smart cities and intelligent transportation systems"
+  authors: "Guevara, L., Auat Cheein, F."
+  venue: "Sustainability, 12 (16), 6469"
+  year: 2020
+  doi: "10.3390/su12166469"
+  topics: [infrastructure]
+
+- title: "Cluster-based scan registration for vehicle localization in urban environments"
+  authors: "Guevara, J., Auat Cheein, F."
+  venue: "Proceedings - 4th IEEE International Conference on Robotic Computing, IRC 2020, 87–92"
+  year: 2020
+  doi: "10.1109/IRC.2020.00021"
+  type: conference
+  topics: [lidar, navigation]
+
+- title: "Point cloud-based estimation of effective payload volume for earthmoving loaders"
+  authors: "Guevara, J., Arevalo-Ramirez, T., Yandun, F., Torres-Torriti, M., Auat Cheein, F."
+  venue: "Automation in Construction, 117, 103207"
+  year: 2020
+  doi: "10.1016/j.autcon.2020.103207"
+  topics: [lidar, infrastructure]
+
+- title: "Serial switch only rectifier as a power conditioning circuit for electric field energy harvesting"
+  authors: "Menéndez, O., Romero, L., Auat Cheein, F."
+  venue: "Energies, 13 (20), 5279"
+  year: 2020
+  doi: "10.3390/en13205279"
+  topics: [infrastructure]
+
+- title: "A comprehensive performance evaluation of different mobile manipulators used as displaceable 3D printers of building elements for the construction industry"
+  authors: "Rivera, R.G., Alvarado, R.G., Martínez-Rocamora, A., Auat Cheein, F."
+  venue: "Sustainability, 12 (11), 4378"
+  year: 2020
+  doi: "10.3390/su12114378"
+  topics: [construction, manipulation]
+
+- title: "Tube-based nonlinear model predictive control for autonomous skid-steer mobile robots with tire–terrain interactions"
+  authors: "Prado, Á.J., Torres-Torriti, M., Yuz, J., Auat Cheein, F."
+  venue: "Control Engineering Practice, 101, 104451"
+  year: 2020
+  doi: "10.1016/j.conengprac.2020.104451"
+  topics: [navigation]
+
+- title: "Projections of 3D-printed construction in Chile"
+  authors: "García-Alvarado, R., Martínez, A., González, L., Auat Cheein, F."
+  venue: "Revista Ingenieria de Construccion, 35 (1), 60–72"
+  year: 2020
+  doi: "10.4067/S0718-50732020000100060"
+  topics: [construction]
+
+- title: "H∞-Based Terrain Disturbance Rejection for Hydraulically Actuated Mobile Manipulators with a Nonrigid Link"
+  authors: "Rigotti-Thompson, M., Torres-Torriti, M., Auat Cheein, F., Troni, G."
+  venue: "IEEE/ASME Transactions on Mechatronics, 25 (5), 2523–2533"
+  year: 2020
+  doi: "10.1109/TMECH.2020.2983072"
+  topics: [manipulation, infrastructure]
+
+- title: "Headland turning algorithmization for autonomous N-trailer vehicles in agricultural scenarios"
+  authors: "Guevara, L., Michałek, M.M., Auat Cheein, F."
+  venue: "Computers and Electronics in Agriculture, 175, 105541"
+  year: 2020
+  doi: "10.1016/j.compag.2020.105541"
+  topics: [navigation, field-robots]
+
+- title: "Parametric Programming of 3D Printed Curved Walls for Cost-Efficient Building Design"
+  authors: "Martínez-Rocamora, A., García-Alvarado, R., Casanova-Medina, E., González-Böhme, L.F., Auat Cheein, F."
+  venue: "Journal of Construction Engineering and Management, 146 (5), 04020039"
+  year: 2020
+  doi: "10.1061/(ASCE)CO.1943-7862.0001811"
+  topics: [construction]
+
+- title: "Comparison of convolutional neural networks in fruit detection and counting: A comprehensive evaluation"
+  authors: "Vasconez, J.P., Delpiano, J., Vougioukas, S., Auat Cheein, F."
+  venue: "Computers and Electronics in Agriculture, 173, 105348"
+  year: 2020
+  doi: "10.1016/j.compag.2020.105348"
+  topics: [vision, phenotyping]
+
+- title: "Analyzing and overcoming the effects of GNSS error on LiDAR based orchard parameters estimation"
+  authors: "Guevara, J., Auat Cheein, F., Gené-Mola, J., Rosell-Polo, J.R., Gregorio, E."
+  venue: "Computers and Electronics in Agriculture, 170, 105255"
+  year: 2020
+  doi: "10.1016/j.compag.2020.105255"
+  topics: [lidar, estimation, phenotyping]
+
+- title: "Online inertial parameter estimation for robotic loaders"
+  authors: "Sánchez, M.C., Torres-Torriti, M., Auat Cheein, F."
+  venue: "IFAC-PapersOnLine, 53 (2), 8763–8770"
+  year: 2020
+  doi: "10.1016/j.ifacol.2020.12.1373"
+  type: conference
+  topics: [estimation, infrastructure]
+
+- title: "A fuzzy-based driver assistance system using human cognitive parameters and driving style information"
+  authors: "Vasconez, J.P., Viscaino, M., Guevara, L., Auat Cheein, F."
+  venue: "Cognitive Systems Research, 64, 174–190"
+  year: 2020
+  doi: "10.1016/j.cogsys.2020.08.007"
+  topics: [hri]
+
+- title: "Fruit detection, yield prediction and canopy geometric characterization using LiDAR with forced air flow"
+  authors: "Gené-Mola, J., Gregorio, E., Auat Cheein, F., Guevara, J., Llorens, J., Sanz-Cortiella, R., Escolà, A., Rosell-Polo, J.R."
+  venue: "Computers and Electronics in Agriculture, 168, 105121"
+  year: 2020
+  doi: "10.1016/j.compag.2019.105121"
+  topics: [lidar, phenotyping]
+
+- title: "Detection and characterization of cherries: A deep learning usability case study in Chile"
+  authors: "Villacrés, J.F., Auat Cheein, F."
+  venue: "Agronomy, 10 (6), 835"
+  year: 2020
+  doi: "10.3390/agronomy10060835"
+  topics: [vision, phenotyping]
+
+- title: "Moisture content estimation of Pinus radiata and Eucalyptus globulus from reconstructed leaf reflectance in the SWIR region"
+  authors: "Arevalo-Ramirez, T., Villacrés, J., Fuentes, A., Reszka, P., Auat Cheein, F."
+  venue: "Biosystems Engineering, 193, 187–205"
+  year: 2020
+  doi: "10.1016/j.biosystemseng.2020.03.004"
+  topics: [spectral, environment]
+
+- title: "Usability analysis of scan matching techniques for localization of field machinery in avocado groves"
+  authors: "Auat Cheein, F., Torres-Torriti, M., Rosell-Polo, J.R."
+  venue: "Computers and Electronics in Agriculture, 162, 941–950"
+  year: 2019
+  doi: "10.1016/j.compag.2019.05.024"
+  topics: [lidar, field-robots]
+
+- title: "A single sensor system for mapping in GNSS-denied environments"
+  authors: "de Paula Veronese, L., Badue, C., Auat Cheein, F., Guivant, J., De Souza, A.F."
+  venue: "Cognitive Systems Research, 56, 246–261"
+  year: 2019
+  doi: "10.1016/j.cogsys.2019.03.018"
+  topics: [lidar, navigation]
+
+- title: "Robotic care: A low cost design to assist therapy for brain stroke rehabilitation"
+  authors: "Prieto, P., Auat Cheein, F., Escobar, M., Vallejos, R., Maldonado, P., Larrain, C., Serey, M."
+  venue: "Proceedings of the Design Society: International Conference on Engineering Design, 2019-August, 975–984"
+  year: 2019
+  doi: "10.1017/dsi.2019.103"
+  type: conference
+  topics: [assistive]
+
+- title: "Human–robot interaction in agriculture: A survey and current challenges"
+  authors: "Vasconez, J.P., Kantor, G.A., Auat Cheein, F."
+  venue: "Biosystems Engineering, 179, 35–48"
+  year: 2019
+  doi: "10.1016/j.biosystemseng.2018.12.005"
+  topics: [hri, field-robots]
+
+- title: "Fruit detection in an apple orchard using a mobile terrestrial laser scanner"
+  authors: "Gené-Mola, J., Gregorio, E., Guevara, J., Auat Cheein, F., Sanz-Cortiella, R., Escolà, A., Llorens, J., Morros, J.-R., Ruiz-Hidalgo, J., Vilaplana, V., Rosell-Polo, J.R."
+  venue: "Biosystems Engineering, 187, 171–184"
+  year: 2019
+  doi: "10.1016/j.biosystemseng.2019.08.017"
+  topics: [lidar, phenotyping]
+
+- title: "Foliar moisture content from the spectral signature for wildfire risk assessments in Valparaíso-Chile"
+  authors: "Villacrés, J., Arevalo-Ramirez, T., Fuentes, A., Reszka, P., Auat Cheein, F."
+  venue: "Sensors, 19 (24), 5475"
+  year: 2019
+  doi: "10.3390/s19245475"
+  topics: [spectral, environment]
+
+- title: "Mechatronized maximum power point tracking for electric field energy harvesting sensor"
+  authors: "Menéndez, O., Kouro, S., Pérez, M., Auat Cheein, F."
+  venue: "AEU - International Journal of Electronics and Communications, 110, 152830"
+  year: 2019
+  doi: "10.1016/j.aeue.2019.152830"
+  topics: [infrastructure]
+
+- title: "Prognosis of the energy and instantaneous power consumption in electric vehicles enhanced by visual terrain classification"
+  authors: "Romero Schmidt, J., Auat Cheein, F."
+  venue: "Computers and Electrical Engineering, 78, 120–131"
+  year: 2019
+  doi: "10.1016/j.compeleceng.2019.07.003"
+  topics: [estimation, vision]
+
+- title: "Assessment of power consumption of electric machinery in agricultural tasks for enhancing the route planning problem"
+  authors: "Romero Schmidt, J., Auat Cheein, F."
+  venue: "Computers and Electronics in Agriculture, 163, 104868"
+  year: 2019
+  doi: "10.1016/j.compag.2019.104868"
+  topics: [field-robots, navigation]
+
+- title: "Visual-based positioning of aerial maintenance platforms on overhead transmission lines"
+  authors: "Menéndez, O., Pérez, M., Auat Cheein, F."
+  venue: "Applied Sciences, 9 (1), 165"
+  year: 2019
+  doi: "10.3390/app9010165"
+  topics: [vision, infrastructure]
+
+- title: "Profiling the instantaneous power consumption of electric machinery in agricultural environments: An algebraic approach"
+  authors: "Schmidt, J.R., Eguren, J., Auat Cheein, F."
+  venue: "Sustainability, 11 (7), 2146"
+  year: 2019
+  doi: "10.3390/su11072146"
+  topics: [field-robots, estimation]
+
+- title: "On the design of a human–robot interaction strategy for commercial vehicle driving based on human cognitive parameters"
+  authors: "Vasconez, J.P., Carvajal, D., Auat Cheein, F."
+  venue: "Advances in Mechanical Engineering, 11 (7)"
+  year: 2019
+  doi: "10.1177/1687814019862715"
+  topics: [hri]
+
+- title: "Sleepiness Detection for Cooperative Vehicle Navigation Strategies"
+  authors: "Vasconez, J.P., Auat Cheein, F."
+  venue: "2018 5th International Conference on Control, Decision and Information Technologies, CoDIT 2018, 940–945"
+  year: 2018
+  doi: "10.1109/CoDIT.2018.8394931"
+  type: conference
+  topics: [hri, vision]
+
+- title: "Mechatronic terrestrial LiDAR for canopy porosity and crown surface estimation"
+  authors: "Pfeiffer, S.A., Guevara, J., Auat Cheein, F., Sanz, R."
+  venue: "Computers and Electronics in Agriculture, 146, 104–113"
+  year: 2018
+  doi: "10.1016/j.compag.2018.01.022"
+  topics: [lidar, phenotyping]
+
+- title: "Photovoltaic modules diagnosis using artificial vision techniques for artifact minimization"
+  authors: "Menéndez, O., Guamán, R., Pérez, M., Auat Cheein, F."
+  venue: "Energies, 11 (7), 1688"
+  year: 2018
+  doi: "10.3390/en11071688"
+  topics: [vision, infrastructure]
+
+- title: "Probabilistic self-tuning approaches for enhancing performance of autonomous vehicles in changing terrains"
+  authors: "Prado, A.J., Auat Cheein, F., Blazic, S., Torres-Torriti, M."
+  venue: "Journal of Terramechanics, 78, 39–51"
+  year: 2018
+  doi: "10.1016/j.jterra.2018.04.001"
+  topics: [navigation]
+
+- title: "A pattern recognition strategy for visual grape bunch detection in vineyards"
+  authors: "Pérez-Zavala, R., Torres-Torriti, M., Auat Cheein, F., Troni, G."
+  venue: "Computers and Electronics in Agriculture, 151, 136–149"
+  year: 2018
+  doi: "10.1016/j.compag.2018.05.019"
+  topics: [vision, phenotyping]
+
+- title: "Assessing the estimation of trawling catches using LiDAR sensor technology"
+  authors: "Vallejos, R., Yandún, F., San Martín, M.A., Escobar, V., Román, C., Auat Cheein, F."
+  venue: "Ocean and Coastal Management, 165, 99–108"
+  year: 2018
+  doi: "10.1016/j.ocecoaman.2018.08.016"
+  topics: [lidar, environment]
+
+- title: "Finding a Proper Approach to Obtain Cognitive Parameters from Human Faces under Illumination Variations"
+  authors: "Vasconez, J.P., Auat Cheein, F."
+  venue: "2018 5th International Conference on Control, Decision and Information Technologies, CoDIT 2018, 946–951"
+  year: 2018
+  doi: "10.1109/CoDIT.2018.8394947"
+  type: conference
+  topics: [hri, vision]
+
+- title: "Machine-learning based approaches for self-tuning trajectory tracking controllers under terrain changes in repetitive tasks"
+  authors: "Prado, Á.J., Michałek, M.M., Auat Cheein, F."
+  venue: "Engineering Applications of Artificial Intelligence, 67, 63–80"
+  year: 2018
+  doi: "10.1016/j.engappai.2017.09.013"
+  topics: [navigation]
+
+- title: "Terrain classification using ToF sensors for the enhancement of agricultural machinery traversability"
+  authors: "Yandun Narváez, F., Gregorio, E., Escolà, A., Rosell-Polo, J.R., Torres-Torriti, M., Auat Cheein, F."
+  venue: "Journal of Terramechanics, 76, 1–13"
+  year: 2018
+  doi: "10.1016/j.jterra.2017.10.005"
+  topics: [vision, field-robots]
+
+- title: "Toward semantic action recognition for avocado harvesting process based on single shot multibox detector"
+  authors: "Vasconez, J.P., Salvo, J., Auat Cheein, F."
+  venue: "IEEE ICA-ACCA 2018 - IEEE International Conference on Automation/23rd Congress of the Chilean Association of Automatic Control: Towards an Industry 4.0 - Proceedings, 8609848"
+  year: 2018
+  doi: "10.1109/ICA-ACCA.2018.8609848"
+  type: conference
+  topics: [hri, vision, manipulation]
+
+- title: "Overcoming the Loss of Performance in Unmanned Ground Vehicles Due to the Terrain Variability"
+  authors: "Prado, J., Yandun, F., Torres Torriti, M., Auat Cheein, F."
+  venue: "IEEE Access, 6, 17391–17406"
+  year: 2018
+  doi: "10.1109/ACCESS.2018.2808538"
+  topics: [navigation]
+
+- title: "Preliminary Results on Reducing the Workload of Assistive Vehicle Users: A Collaborative Driving Approach"
+  authors: "González, E., Auat Cheein, F."
+  venue: "International Journal of Social Robotics, 10 (5), 555–568"
+  year: 2018
+  doi: "10.1007/s12369-018-0465-8"
+  topics: [assistive, hri]
+
+- title: "H∞ controller design for a robotic research and educational mining loader"
+  authors: "Rigotti-Thompson, M., Torres-Torriti, M., Auat Cheein, F., Troni, G."
+  venue: "Proceedings of the 2018 19th International Conference on Research and Education in Mechatronics, REM 2018, 18–23"
+  year: 2018
+  doi: "10.1109/REM.2018.8421769"
+  type: conference
+  topics: [manipulation, infrastructure]
+
+- title: "Guest editorial focused section on mechatronics applications in agriculture"
+  authors: "Auat Cheein, F., Kantor, G., Reina, G., Torres-Torriti, M."
+  venue: "IEEE/ASME Transactions on Mechatronics, 22 (6), 2397–2398"
+  year: 2017
+  doi: "10.1109/TMECH.2017.2774106"
+  note: "Editorial"
+  topics: [field-robots]
+
+- title: "Robotics in Power Systems: Enabling a More Reliable and Safe Grid"
+  authors: "Menendez, O., Auat Cheein, F., Perez, M., Kouro, S."
+  venue: "IEEE Industrial Electronics Magazine, 11 (2), 22–34"
+  year: 2017
+  doi: "10.1109/MIE.2017.2686458"
+  topics: [infrastructure]
+
+- title: "Flexible system of multiple RGB-D sensors for measuring and classifying fruits in agri-food Industry"
+  authors: "Méndez Perez, R., Auat Cheein, F., Rosell-Polo, J.R."
+  venue: "Computers and Electronics in Agriculture, 139, 231–242"
+  year: 2017
+  doi: "10.1016/j.compag.2017.05.014"
+  topics: [vision, food]
+
+- title: "Agricultural service unit motion planning under harvesting scheduling and terrain constraints"
+  authors: "Auat Cheein, F., Torres-Torriti, M., Hopfenblatt, N.B., Prado, Á.J., Calabi, D."
+  venue: "Journal of Field Robotics, 34 (8), 1531–1542"
+  year: 2017
+  doi: "10.1002/rob.21738"
+  topics: [field-robots, navigation]
+
+- title: "General dynamic model for skid-steer mobile manipulators with wheel-ground interactions"
+  authors: "Aguilera-Marinovic, S., Torres-Torriti, M., Auat Cheein, F."
+  venue: "IEEE/ASME Transactions on Mechatronics, 22 (1), 433–444"
+  year: 2017
+  doi: "10.1109/TMECH.2016.2601308"
+  topics: [manipulation]
+
+- title: "A survey of ranging and imaging techniques for precision agriculture phenotyping"
+  authors: "Narvaez, F.Y., Reina, G., Torres-Torriti, M., Kantor, G., Auat Cheein, F."
+  venue: "IEEE/ASME Transactions on Mechatronics, 22 (6), 2428–2439"
+  year: 2017
+  doi: "10.1109/TMECH.2017.2760866"
+  topics: [phenotyping, lidar, vision]
+
+- title: "LiDAR and thermal images fusion for ground-based 3D characterisation of fruit trees"
+  authors: "Yandún Narváez, F.J., Salvo del Pedregal, J., Prieto, P.A., Torres-Torriti, M., Auat Cheein, F."
+  venue: "Biosystems Engineering, 151, 479–494"
+  year: 2016
+  doi: "10.1016/j.biosystemseng.2016.10.012"
+  topics: [lidar, phenotyping]
+
+- title: "Algebraic path tracking to aid the manual harvesting of olives using an automated service unit"
+  authors: "Auat Cheein, F., Scaglia, G., Torres-Torriti, M., Guivant, J., Prado, A.J., Arnò, J., Escolà, A., Rosell-Polo, J.R."
+  venue: "Biosystems Engineering, 142, 117–132"
+  year: 2016
+  doi: "10.1016/j.biosystemseng.2015.12.006"
+  topics: [field-robots, navigation, manipulation]
+
+- title: "Large-scale mapping in complex field scenarios using an autonomous car"
+  authors: "Mutz, F., Veronese, L.P., Oliveira-Santos, T., De Aguiar, E., Auat Cheein, F., Ferreira De Souza, A."
+  venue: "Expert Systems with Applications, 46, 439–462"
+  year: 2016
+  doi: "10.1016/j.eswa.2015.10.045"
+  topics: [lidar, navigation]
+
+- title: "Classifying Agricultural Terrain for Machinery Traversability Purposes"
+  authors: "Yandun, F.J., Gregorio, E., Zúñiga, M., Escolá, A., Rosell-Polo, J.R., Auat Cheein, F."
+  venue: "IFAC-PapersOnLine, 49 (16), 457–462"
+  year: 2016
+  doi: "10.1016/j.ifacol.2016.10.083"
+  type: conference
+  topics: [vision, field-robots]
+
+- title: "Vision based inspection of transmission lines using unmanned aerial vehicles"
+  authors: "Menendez, O.A., Perez, M., Auat Cheein, F."
+  venue: "IEEE International Conference on Multisensor Fusion and Integration for Intelligent Systems, 412–417"
+  year: 2016
+  doi: "10.1109/MFI.2016.7849523"
+  type: conference
+  topics: [vision, uav-satellite, infrastructure]
+
+- title: "A Computational Geometry Approach for Localization and Tracking in GPS-denied Environments"
+  authors: "Veronese, L.D.P., Auat Cheein, F., Bastos-Filho, T., Ferreira De Souza, A., de Aguiar, E."
+  venue: "Journal of Field Robotics, 33 (7), 946–966"
+  year: 2016
+  doi: "10.1002/rob.21594"
+  topics: [lidar, navigation]
+
+- title: "Intelligent Sampling Technique for Path Tracking Controllers"
+  authors: "Auat Cheein, F."
+  venue: "IEEE Transactions on Control Systems Technology, 24 (2), 747–755"
+  year: 2016
+  doi: "10.1109/TCST.2015.2450180"
+  topics: [navigation]
+
+- title: "Probabilistic approaches for self-tuning path tracking controllers using prior knowledge of the terrain"
+  authors: "Prado, A.J., Auat Cheein, F., Torres-Torriti, M."
+  venue: "IEEE International Conference on Intelligent Robots and Systems, 2016-November, 3095–3100"
+  year: 2016
+  doi: "10.1109/IROS.2016.7759479"
+  type: conference
+  topics: [navigation]
+
+- title: "A light-weight yet accurate localization system for autonomous cars in large-scale and complex environments"
+  authors: "De Paula Veronese, L., Guivant, J., Auat Cheein, F., Oliveira-Santos, T., Mutz, F., De Aguiar, E., Badue, C., De Souza, A.F."
+  venue: "IEEE Conference on Intelligent Transportation Systems, Proceedings, ITSC, 520–525"
+  year: 2016
+  doi: "10.1109/ITSC.2016.7795604"
+  type: conference
+  topics: [lidar, navigation]
+
+- title: "Strategy for collaborative navigation in assistive robotics: Reducing user workload"
+  authors: "González, E.A., Auat Cheein, F."
+  venue: "2015 4th International Conference on Systems and Control, ICSC 2015, 430–435"
+  year: 2015
+  doi: "10.1109/ICoSC.2015.7153284"
+  type: conference
+  topics: [assistive, hri]
+
+- title: "Human-inspired sound environment recognition system for assistive vehicles"
+  authors: "Vidal, E.G., Zarricueta, E.F., Auat Cheein, F."
+  venue: "Journal of Neural Engineering, 12 (1), 016012"
+  year: 2015
+  doi: "10.1088/1741-2560/12/1/016012"
+  topics: [assistive]
+
+- title: "Real-time approaches for characterization of fully and partially scanned canopies in groves"
+  authors: "Auat Cheein, F., Guivant, J., Sanz, R., Escolà, A., Yandún, F., Torres-Torriti, M., Rosell-Polo, J.R."
+  venue: "Computers and Electronics in Agriculture, 118, 361–371"
+  year: 2015
+  doi: "10.1016/j.compag.2015.09.017"
+  topics: [lidar, phenotyping]
+
+- title: "Re-emission and satellite aerial maps applied to vehicle localization on urban environments"
+  authors: "Veronese, L.D.P., De Aguiar, E., Nascimento, R.C., Guivant, J., Auat Cheein, F., De Souza, A.F., Oliveira-Santos, T."
+  venue: "IEEE International Conference on Intelligent Robots and Systems, 2015-December, 4285–4290"
+  year: 2015
+  doi: "10.1109/IROS.2015.7353984"
+  type: conference
+  topics: [lidar, navigation, uav-satellite]
+
+- title: "Navigation assistance system based on collision risks estimation using depth sensors"
+  authors: "Zarricueta, E.F., Auat Cheein, F."
+  venue: "2015 4th International Conference on Systems and Control, ICSC 2015, 436–442"
+  year: 2015
+  doi: "10.1109/ICoSC.2015.7153283"
+  type: conference
+  topics: [assistive, navigation]
+
+- title: "Human-robot interaction in precision agriculture: Sharing the workspace with service units"
+  authors: "Auat Cheein, F., Herrera, D., Gimenez, J., Carelli, R., Torres-Torriti, M., Rosell-Polo, J.R., Escola, A., Arno, J."
+  venue: "Proceedings of the IEEE International Conference on Industrial Technology, 2015-June, 289–295"
+  year: 2015
+  doi: "10.1109/ICIT.2015.7125113"
+  type: conference
+  topics: [hri, field-robots]
+
+- title: "Advances in Structured Light Sensors Applications in Precision Agriculture and Livestock Farming"
+  authors: "Rosell-Polo, J.R., Auat Cheein, F., Gregorio, E., Andújar, D., Puigdomènech, L., Masip, J., Escolà, A."
+  venue: "Advances in Agronomy, 133, 71–112"
+  year: 2015
+  doi: "10.1016/bs.agron.2015.05.002"
+  topics: [vision, phenotyping]
+
+- title: "Computational approaches for improving the performance of path tracking controllers for mobile robots"
+  authors: "Auat Cheein, F., Blazic, S., Torres-Torriti, M."
+  venue: "IEEE International Conference on Intelligent Robots and Systems, 2015-December, 6495–6500"
+  year: 2015
+  doi: "10.1109/IROS.2015.7354305"
+  type: conference
+  topics: [navigation]
+
+- title: "Trajectory-tracking controller design with constraints in the control signals: A case study in mobile robots"
+  authors: "Serrano, M.E., Scaglia, G.J.E., Auat Cheein, F., Mut, V., Ortiz, O.A."
+  venue: "Robotica, 33 (10), 2186–2203"
+  year: 2015
+  doi: "10.1017/S0263574714001325"
+  topics: [navigation]
+
+- title: "SLAM-based incremental convex hull processing approach for treetop volume estimation"
+  authors: "Auat Cheein, F., Guivant, J."
+  venue: "Computers and Electronics in Agriculture, 102, 19–30"
+  year: 2014
+  doi: "10.1016/j.compag.2014.01.002"
+  topics: [lidar, phenotyping]
+
+- title: "Towards a new modality-independent interface for a robotic wheelchair"
+  authors: "Bastos-Filho, T.F., Auat Cheein, F., Muller, S.M.T., Celeste, W.C., De La Cruz, C., Cavalieri, D.C., Sarcinelli-Filho, M., Amaral, P.F.S., Perez, E., Soria, C.M., Carelli, R."
+  venue: "IEEE Transactions on Neural Systems and Rehabilitation Engineering, 22 (3), 567–584"
+  year: 2014
+  doi: "10.1109/TNSRE.2013.2265237"
+  topics: [assistive, hri]
+
+- title: "Trajectory Tracking Controller Design for Unmanned Vehicles: A New Methodology"
+  authors: "Auat Cheein, F., Scaglia, G."
+  venue: "Journal of Field Robotics, 31 (6), 861–887"
+  year: 2014
+  doi: "10.1002/rob.21492"
+  topics: [navigation]
+
+- title: "Modeling of skid-steer mobile manipulators using spatial vector algebra and experimental validation with a compact loader"
+  authors: "Aguilera, S., Torres-Torriti, M., Auat Cheein, F."
+  venue: "IEEE International Conference on Intelligent Robots and Systems, 1649–1655"
+  year: 2014
+  doi: "10.1109/IROS.2014.6942776"
+  type: conference
+  topics: [manipulation]
+
+- title: "SLAM-based maneuverability strategy for unmanned car-like vehicles"
+  authors: "Auat Cheein, F."
+  venue: "Robotica, 31 (6), 905–921"
+  year: 2013
+  doi: "10.1017/S0263574713000131"
+  topics: [lidar, navigation]
+
+- title: "Sound-based environment recognition for constraining assistive robotic navigation using artificial neural networks"
+  authors: "Vidal, E.G., Zarricueta, E.F., Prieto, P., De Souza, A., Bastos-Filho, T., De Aguiar, E., Auat Cheein, F."
+  venue: "Australasian Conference on Robotics and Automation, ACRA"
+  year: 2013
+  type: conference
+  topics: [assistive]
+
+- title: "Covariance-based measurement selection criterion for Gaussian-based algorithms"
+  authors: "Auat Cheein, F."
+  venue: "Entropy, 15 (1), 287–310"
+  year: 2013
+  doi: "10.3390/e15010287"
+  topics: [estimation]
+
+- title: "Autonomous Simultaneous Localization and Mapping driven by Monte Carlo uncertainty maps-based navigation"
+  authors: "Auat Cheein, F., Pereira, F.M.L., Di Sciascio, F., Carelli, R."
+  venue: "Knowledge Engineering Review, 28 (1), 35–57"
+  year: 2013
+  doi: "10.1017/S0269888912000276"
+  topics: [lidar, navigation]
+
+- title: "Laser-Based Trespassing Prediction in Restrictive Environments: A linear approach"
+  authors: "Auat Cheein, F., Scaglia, G."
+  venue: "Sensors, 12 (9), 11870–11887"
+  year: 2012
+  doi: "10.3390/s120911870"
+  topics: [lidar, estimation]
+
+- title: "Autonomous SLAM-based robotic wheelchair's assistive navigation for confined spaces"
+  authors: "Auat Cheein, F., De la Cruz, C., Carelli, R., Bastos-Filho, T.F."
+  venue: "RIAI - Revista Iberoamericana de Automatica e Informatica Industrial, 8 (2), 81–92"
+  year: 2011
+  doi: "10.1016/s1697-7912(11)70029-2"
+  topics: [assistive, lidar, navigation]
+
+- title: "Maneuverability strategy for assistive vehicles navigating within confined spaces"
+  authors: "Auat Cheein, F., De La Cruz, C., Bastos-Filho, T.F."
+  venue: "International Journal of Advanced Robotic Systems, 8 (3), 62–75"
+  year: 2011
+  doi: "10.5772/10668"
+  topics: [assistive, navigation]
+
+- title: "Towards features updating selection based on the covariance matrix of the SLAM system state"
+  authors: "Auat Cheein, F., Di Sciascio, F., Scaglia, G., Carelli, R."
+  venue: "Robotica, 29 (2), 271–282"
+  year: 2011
+  doi: "10.1017/S0263574710000111"
+  topics: [lidar, estimation]
+
+- title: "Optimized EIF-SLAM algorithm for precision agriculture mapping based on stems detection"
+  authors: "Auat Cheein, F., Steiner, G., Perez Paina, G., Carelli, R."
+  venue: "Computers and Electronics in Agriculture, 78 (2), 195–207"
+  year: 2011
+  doi: "10.1016/j.compag.2011.07.007"
+  topics: [lidar, field-robots]
+
+- title: "Ultra Wide-Band localization and SLAM: A comparative study for mobile robot navigation"
+  authors: "Segura, M.J., Auat Cheein, F., Toibero, J.M., Mut, V., Carelli, R."
+  venue: "Sensors, 11 (2), 2035–2055"
+  year: 2011
+  doi: "10.3390/s110202035"
+  topics: [lidar, estimation, navigation]
+
+- title: "Analysis of different feature selection criteria based on a covariance convergence perspective for a SLAM algorithm"
+  authors: "Auat Cheein, F., Carelli, R."
+  venue: "Sensors, 11 (1), 62–89"
+  year: 2011
+  doi: "10.3390/s110100062"
+  topics: [lidar, estimation]
+
+- title: "Autonomous assistance navigation for robotic wheelchairs in confined spaces"
+  authors: "Auat Cheein, F., Carelli, R., De La Cruz, C., Muller, S., Bastos Filho, T.F."
+  venue: "2010 Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBC'10, 503–506"
+  year: 2010
+  doi: "10.1109/IEMBS.2010.5625976"
+  type: conference
+  topics: [assistive, navigation]
+
+- title: "Monte Carlo uncertainty maps-based for mobile robot autonomous SLAM navigation"
+  authors: "Auat Cheein, F., Toibero, J.M., Di Sciascio, F., Carelli, R., Pereira, F.L."
+  venue: "Proceedings of the IEEE International Conference on Industrial Technology, 1433–1438"
+  year: 2010
+  doi: "10.1109/ICIT.2010.5472495"
+  type: conference
+  topics: [lidar, navigation]
+
+- title: "SLAM-based robotic wheelchair navigation system designed for confined spaces"
+  authors: "De La Cruz, C., Bastos, T.F., Auat Cheein, F., Carelli, R."
+  venue: "IEEE International Symposium on Industrial Electronics, 2331–2336"
+  year: 2010
+  doi: "10.1109/ISIE.2010.5637760"
+  type: conference
+  topics: [assistive, lidar, navigation]
+
+- title: "SLAM-based turning strategy in restricted environments for car-like mobile robots"
+  authors: "Auat Cheein, F., Carelli, R., De La Cruz, C., Bastos-Filho, T.F."
+  venue: "Proceedings of the IEEE International Conference on Industrial Technology, 602–607"
+  year: 2010
+  doi: "10.1109/ICIT.2010.5472734"
+  type: conference
+  topics: [lidar, navigation]
+
+- title: "Solution to a door crossing problem for an autonomous wheelchair"
+  authors: "Auat Cheein, F., De La Cruz, C., Carelli, R., Bastos-Filho, T.F."
+  venue: "2009 IEEE/RSJ International Conference on Intelligent Robots and Systems, IROS 2009, 4931–4936"
+  year: 2009
+  doi: "10.1109/IROS.2009.5354608"
+  type: conference
+  topics: [assistive, navigation]
+
+- title: "Feature selection criteria for real time EKF-SLAM algorithm"
+  authors: "Auat Cheein, F., Scaglia, G., Di Sciascio, F., Carelli, R."
+  venue: "International Journal of Advanced Robotic Systems, 6 (3), 229–238"
+  year: 2009
+  doi: "10.5772/7237"
+  topics: [lidar, estimation]
+
+- title: "Human-machine interfaces based on EMG and EEG applied to robotic systems"
+  authors: "Ferreira, A., Celeste, W.C., Auat Cheein, F., Bastos-Filho, T.F., Sarcinelli-Filho, M., Carelli, R."
+  venue: "Journal of NeuroEngineering and Rehabilitation, 5, 10"
+  year: 2008
+  doi: "10.1186/1743-0003-5-10"
+  topics: [assistive, hri]
+
+- title: "Probabilistic workspace scan modes of a robot manipulator commanded by EEG signals"
+  authors: "Auat Cheein, F., Di Sciascio, F., Carelli, R., Bastos-Filho, T.F."
+  venue: "BIODEVICES 2008 - Proceedings of the 1st International Conference on Biomedical Electronics and Devices, 2, 3–8"
+  year: 2008
+  type: conference
+  topics: [assistive, hri]
+
+- title: "Human-machine interfaces based on EMG and EEG applied to robotic systems"
+  authors: "Ferreira, A., Celeste, W.C., Auat Cheein, F., Bastos-Filho, T.F., Sarcinelli-Filho, M."
+  venue: "Proceedings of the 2nd International Workshop on Biosignal Processing and Classification, BPC 2006, in Conjunction with ICINCO 2006, 116–125"
+  year: 2006
+  type: conference
+  topics: [assistive, hri]
+
+- title: "Teleoperation of an industrial manipulator through a TCP/IP channel using EEG signals"
+  authors: "Ferreira, A., Bastos-Filho, T.F., Sarcinelli-Filho, M., Auat Cheein, F., Postigo, J.F., Carelli, R."
+  venue: "IEEE International Symposium on Industrial Electronics, 4, 3066–3071"
+  year: 2006
+  doi: "10.1109/ISIE.2006.296105"
+  type: conference
+  topics: [assistive, hri, manipulation]
 
 # ---------------------------------------------------------------- health and assistive technologies
-  topics: [field-robots]
 
 - title: "Color Dependence Analysis in a CNN-Based Computer-Aided Diagnosis System for Middle and External Ear Diseases"
   authors: "Viscaino, M., Talamilla, M., Maass, J.C., Henríquez, P., Délano, P.H., Auat Cheein, C., Auat Cheein, F."
